@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#6b1f4b">
+<title>ثبت سفارش دوخت | دوخت هستیا</title>
+<style>
+:root{--p:#6b1f4b;--a:#e87896;--bg:#fbf4f6;--bd:#efd9e2;--tx:#2b1a24;--m:#8a6a7b;--er:#c0264a;--wn:#b36b00;--ok:#1f8a5b}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--tx);font:15px/1.7 Vazirmatn,Tahoma,"Segoe UI",system-ui,sans-serif;padding-bottom:40px}
+header{margin:calc(10px + env(safe-area-inset-top)) 12px 0;padding:10px 14px;display:flex;align-items:center;gap:12px;background:#fff;border:1px solid var(--bd);border-radius:24px;box-shadow:0 8px 30px #6b1f4b26}
+header svg{width:44px;height:44px;flex:none;border-radius:12px;box-shadow:0 4px 12px #6b1f4b44}
+header b{font-size:19px;color:var(--p);display:block;line-height:1.3}header small{color:var(--m)}
+main{max-width:560px;margin:0 auto;padding:14px 12px}
+.hero{background:linear-gradient(135deg,#6b1f4b,#e87896);color:#fff;border-radius:22px;padding:16px 18px;margin-bottom:14px}
+.hero h1{margin:0 0 4px;font-size:18px}.hero p{margin:0;font-size:13.5px;opacity:.95}
+.card{background:#fff;border:1px solid var(--bd);border-radius:20px;padding:14px;margin-bottom:12px;box-shadow:0 4px 16px #6b1f4b12}
+.card h2{margin:0 0 10px;font-size:15.5px;color:var(--p)}
+label,.lb{display:block;font-weight:600;font-size:14px;margin:10px 0 4px}
+label:first-child,.lb:first-child{margin-top:0}
+.opt{color:var(--m);font-weight:400;font-size:12.5px}.req{color:var(--er)}
+input,select,textarea{width:100%;min-height:46px;padding:10px 12px;border:1.5px solid var(--bd);border-radius:14px;background:#fff;color:var(--tx);font:inherit;outline:none}
+textarea{min-height:90px;resize:vertical}
+input:focus,select:focus,textarea:focus{border-color:var(--a);box-shadow:0 0 0 3px #e8789633}
+input.bad,select.bad{border-color:var(--er)}
+input[type=tel],input.num{direction:ltr;text-align:right}
+select{appearance:none;-webkit-appearance:none;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%236b1f4b' stroke-width='3' stroke-linecap='round'%3E%3Cpath d='M5 9l7 7 7-7'/%3E%3C/svg%3E") no-repeat left 14px center;padding-left:36px}
+.hint{font-size:12.5px;color:var(--m);margin-top:3px}
+.err{font-size:12.5px;color:var(--er);margin-top:3px;min-height:0}
+.warn{font-size:12.5px;color:var(--wn);margin-top:3px}
+.seg{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.seg button{min-height:46px;border:1.5px solid var(--bd);background:#fff;border-radius:14px;font:inherit;font-weight:600;color:var(--m);cursor:pointer}
+.seg button.on{background:linear-gradient(135deg,#6b1f4b,#e87896);color:#fff;border-color:transparent}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{display:flex;align-items:center;gap:6px;min-height:44px;padding:4px 12px 4px 10px;border:1.5px solid var(--bd);border-radius:22px;background:#fff;font:inherit;font-size:13.5px;cursor:pointer;color:var(--tx)}
+.chip i{width:22px;height:22px;border-radius:50%;border:1px solid #0002;flex:none}
+.chip.on{border-color:var(--p);box-shadow:0 0 0 2px #6b1f4b33;font-weight:700}
+.meas{display:grid;grid-template-columns:1fr;gap:2px}
+.mi{padding:6px 0;border-bottom:1px dashed var(--bd)}.mi:last-child{border:0}
+.mi label{margin:0 0 4px}
+.mi .in{display:flex;align-items:center;gap:8px}.mi .in span{color:var(--m);font-size:13px;flex:none}
+.mi .in input{flex:1}
+.imgs{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
+.th{position:relative;width:88px;height:88px;border-radius:14px;overflow:hidden;border:1px solid var(--bd)}
+.th img{width:100%;height:100%;object-fit:cover;display:block}
+.th button{position:absolute;top:2px;left:2px;width:44px;height:44px;border:0;background:none;padding:0;cursor:pointer}
+.th button::after{content:"×";position:absolute;top:4px;left:4px;width:26px;height:26px;border-radius:50%;background:#000a;color:#fff;font-size:20px;line-height:25px;text-align:center}
+.add{min-height:48px;width:100%;border:2px dashed var(--a);background:#fff7fa;color:var(--p);border-radius:14px;font:inherit;font-weight:600;cursor:pointer}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:52px;border:0;border-radius:16px;background:linear-gradient(135deg,#6b1f4b,#e87896);color:#fff;font:inherit;font-size:16px;font-weight:700;cursor:pointer;box-shadow:0 6px 18px #6b1f4b44}
+.btn.sec{background:#fff;color:var(--p);border:1.5px solid var(--p);box-shadow:none;margin-top:10px}
+.btn:disabled{opacity:.6}
+.alert{background:#fff0f3;border:1px solid #f3b6c4;color:var(--er);border-radius:14px;padding:10px 12px;margin-bottom:12px;font-size:14px}
+.done{text-align:center;padding:24px 16px}
+.done .ck{width:72px;height:72px;margin:0 auto 10px;border-radius:50%;background:linear-gradient(135deg,#6b1f4b,#e87896);display:flex;align-items:center;justify-content:center}
+.code{display:inline-block;direction:ltr;font-family:ui-monospace,Menlo,monospace;font-size:20px;font-weight:700;letter-spacing:1px;color:var(--p);background:#fbeaf0;border-radius:12px;padding:6px 16px;margin:8px 0;user-select:all}
+.note{background:#fff8e6;border:1px solid #f2dc9b;border-radius:14px;padding:10px 12px;font-size:13.5px;text-align:right;margin:12px 0}
+.hide{display:none!important}
+footer{text-align:center;color:var(--m);font-size:12.5px;margin-top:16px}
+footer a{color:var(--p)}
+</style>
+</head>
+<body>
+<header><svg id="lg" viewBox="0 0 1024 1024"></svg><div><b>دوخت هستیا</b><small>ثبت سفارش آنلاین</small></div></header>
+<main>
+<div id="formView">
+ <div class="hero"><h1>سفارش دوخت لباس</h1><p>مشخصات و اندازه‌ها را وارد کنید تا خیاط با شما تماس بگیرد.</p></div>
+ <div id="topErr" class="alert hide" role="alert"></div>
+ <form id="f" novalidate autocomplete="on">
+  <div class="card"><h2>مشخصات شما</h2>
+   <label for="name">نام و نام‌خانوادگی <span class="req">*</span></label>
+   <input id="name" name="name" autocomplete="name" maxlength="100"><div class="err" id="e_name"></div>
+   <label for="phone">شماره تماس <span class="req">*</span></label>
+   <input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" maxlength="20" placeholder="09123456789"><div class="err" id="e_phone"></div>
+  </div>
+  <div class="card"><h2>لباس</h2>
+   <div class="lb">گروه</div>
+   <div class="seg" id="gSeg"><button type="button" data-g="z" class="on">بانوان</button><button type="button" data-g="m">آقایان</button></div>
+   <div class="row2" style="margin-top:10px">
+    <div><label for="model">مدل لباس</label><select id="model"></select></div>
+    <div><label for="style">سبک</label><select id="style"></select></div>
+   </div>
+  </div>
+  <div class="card"><h2>اندازه‌ها (سانتی‌متر)</h2>
+   <div class="hint" style="margin:-6px 0 8px">اگر اندازه‌ای را نمی‌دانید خالی بگذارید تا خیاط راهنمایی کند.</div>
+   <div class="meas" id="meas"></div>
+  </div>
+  <div class="card"><h2>پارچه</h2>
+   <div class="lb">رنگ پارچه</div>
+   <div class="chips" id="colors"></div>
+   <input id="color" placeholder="یا رنگ دلخواه را بنویسید" maxlength="40" style="margin-top:8px">
+   <label for="fabric">نوع پارچه</label>
+   <select id="fabric"></select>
+   <input id="fabric2" class="hide" placeholder="نوع پارچه را بنویسید" maxlength="60" style="margin-top:8px">
+   <label for="qty">تعداد</label>
+   <input id="qty" class="num" inputmode="numeric" value="1" maxlength="3"><div class="err" id="e_qty"></div>
+  </div>
+  <div class="card"><h2>عکس مدل <span class="opt">(اختیاری، تا ۳ عکس)</span></h2>
+   <button type="button" class="add" id="addImg">+ افزودن عکس (دوربین یا گالری)</button>
+   <input type="file" id="file" accept="image/*" multiple class="hide">
+   <div class="imgs" id="imgs"></div><div class="err" id="e_img"></div>
+  </div>
+  <div class="card"><h2>توضیحات</h2>
+   <textarea id="note" maxlength="1000" placeholder="هر نکته‌ای که لازم است بدانیم…"></textarea>
+  </div>
+  <button class="btn" id="go" type="submit">ثبت درخواست</button>
+ </form>
+ <footer id="ft"></footer>
+</div>
+
+<div id="doneView" class="hide">
+ <div class="card done">
+  <div class="ck"><svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+  <h2 style="font-size:19px">درخواست شما ثبت شد</h2>
+  <div id="doneMsg">ممنونیم! به‌زودی با شما تماس می‌گیریم.</div>
+  <div>کد پیگیری:</div><div class="code" id="trk"></div>
+  <div id="fbBox" class="hide">
+   <div class="note">چون این صفحه به سرور وصل نیست، درخواست شما <b>هنوز برای خیاط ارسال نشده است</b>. لطفاً فایل سفارش را از دکمه‌ی زیر ارسال کنید، یا همان فایل را از طریق اینستاگرام، تلگرام، ایتا یا واتساپ برای خیاط بفرستید.</div>
+   <button class="btn" id="shareBtn" type="button">ارسال فایل سفارش</button>
+   <button class="btn sec" id="copyBtn" type="button">کپی متن خلاصه</button>
+  </div>
+  <button class="btn sec" id="again" type="button" style="margin-top:18px">ثبت درخواست جدید</button>
+ </div>
+</div>
+</main>
+
+<script src="config.js"></script>
+<script>
+/*DATA-START*/
+const LG=id=>`<defs><linearGradient id="${id}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6b1f4b"/><stop offset="1" stop-color="#e87896"/></linearGradient></defs><rect width="1024" height="1024" rx="220" fill="url(#${id})"/><path d="M700 260L330 700" stroke="#fff" stroke-width="34" stroke-linecap="round"/><circle cx="692" cy="258" r="42" fill="none" stroke="#fff" stroke-width="22"/><path d="M692 300C760 420 640 520 700 730" fill="none" stroke="#ffd678" stroke-width="14" stroke-linecap="round"/><path d="M300 820h50M395 820h50M490 820h50M585 820h50M680 820h50" stroke="#fff" stroke-width="16" stroke-linecap="round"/>`;
+window.__LG=LG;
+const MODELS={z:['شلوار','شلوارک','مانتو','تونیک','پیراهن','بلوز و تیشرت','تاپ','دامن','هودی','سویشرت','کت','کافتان','لباس مجلسی','لباس عروس','کلاه'],m:['شلوار','شلوارک','پیراهن','تیشرت','جلیقه','هودی','سویشرت','کت','کلاه']};
+const STY={'هودی':['کانگورو'],'سویشرت':['یقه گرد'],'کت':['ساده','کلوش'],'کافتان':['ساده','کلوش'],'لباس مجلسی':['ای‌لاین','کلوش','راسته','چین‌دار'],'لباس عروس':['کلوش','ای‌لاین','چین‌دار'],'شلوار':['راسته','دمپا','تنگ','گشاد','جین','کارگو','پالازو','جاگر'],'دامن':['راسته','ای‌لاین','کلوش','چین‌دار'],'شلوارک':['راسته'],'تاپ':['یقه گرد','یقه هفت'],'تونیک':['ساده','کلوش'],'مانتو':['ساده','کلوش'],'پیراهن':['یقه‌دار','یقه گرد'],'بلوز و تیشرت':['یقه گرد','یقه هفت'],'تیشرت':['یقه گرد','یقه هفت'],'جلیقه':['یقه هفت','یقه گرد'],'کلاه':['لبه‌دار','بدون لبه']};
+const FM={'هودی':['قد','دور سینه','دور کمر','دور باسن','عرض شانه','قد آستین','دور یقه','دور مچ','دور سر هود'],'سویشرت':['قد','دور سینه','دور کمر','دور باسن','عرض شانه','قد آستین','دور یقه','دور مچ'],'کت':['قد','دور سینه','دور کمر','دور باسن','عرض شانه','قد آستین','دور یقه','دور مچ'],'کافتان':['قد جلو','قد پشت','دور سینه','دور کمر','دور باسن','عرض شانه','قد آستین','دور مچ'],'لباس مجلسی':['قد بالاتنه','قد دامن','دور سینه','دور کمر','دور باسن','قد باسن','عرض شانه','دور یقه'],'لباس عروس':['قد بالاتنه','قد دامن','دور سینه','دور کمر','دور باسن','قد باسن','عرض شانه','دور یقه'],'شلوارک':['قد','دور کمر','دور باسن','قد فاق','دور ران'],'تاپ':['قد','دور سینه','دور کمر','دور باسن','عرض شانه','دور یقه'],'تونیک':['قد جلو','قد پشت','دور سینه','دور کمر','دور باسن','عرض شانه','قد آستین','دور مچ'],'شلوار':['قد','دور کمر','دور باسن','قد فاق','دور ران','دور زانو','دم پا'],'پیراهن':['قد','دور سینه','دور کمر','دور باسن','عرض شانه','قد آستین','دور یقه','دور مچ'],'مانتو':['قد جلو','قد پشت','دور سینه','دور کمر','دور باسن','عرض شانه','قد آستین','دور مچ'],'دامن':['قد','دور کمر','دور باسن','قد باسن'],'کلاه':['دور سر','ارتفاع','عرض لبه'],'بلوز و تیشرت':['قد','دور سینه','دور کمر','دور باسن','عرض شانه','قد آستین','دور یقه'],'تیشرت':['قد','دور سینه','دور کمر','دور باسن','عرض شانه','قد آستین','دور یقه'],'جلیقه':['قد','دور سینه','دور کمر','دور باسن','عرض شانه','دور یقه']};
+const FI={'قد بالاتنه':['از کنار گردن روی سینه تا خط کمر، به‌علاوه‌ی دو سانتی‌متر',30,65],'قد دامن':['از خط کمر تا پایین دامن',40,200],'دور سر هود':['دور سر از روی پیشانی (برای هود؛ اگر ننویسید حدود ۵۶ حساب می‌شود)',48,64,1],'قد':['طول کامل (شلوار: از کمر تا ته پا؛ دامن و پیراهن: از بالا تا پایین)',30,150],'قد جلو':['از کنار گردن روی سینه تا پایین',40,130],'قد پشت':['از کنار گردن روی کمر تا پایین',40,130],'دور کمر':['دور باریک‌ترین قسمت کمر',45,150],'دور باسن':['دور پهن‌ترین قسمت باسن',60,170],'دور سینه':['دور برجسته‌ترین قسمت سینه',60,160],'عرض شانه':['نوک یک شانه تا نوک شانه‌ی دیگر',30,60,1],'قد آستین':['از نوک شانه تا مچ دست',40,75],'دور یقه':['دور پایه‌ی گردن',30,50,1],'دور مچ':['دور مچ دست',12,30,1],'قد فاق':['از کمر تا روی صندلی در حالت نشسته',18,45],'دور ران':['دور پهن‌ترین قسمت ران',40,100,1],'دور زانو':['دور زانو',28,65,1],'دم پا':['دور ته پاچه (دلخواه)',22,70,1],'قد باسن':['از کمر تا پهن‌ترین قسمت باسن',14,30,1],'دور سر':['دور سر از روی پیشانی',48,64],'ارتفاع':['ارتفاع بدنه‌ی کلاه',4,35],'عرض لبه':['عرض لبه (۰ = بدون لبه)',0,15,1]};
+FM0=JSON.stringify(FM);
+(()=>{const b=['بالاتنه جلو','بالاتنه پشت','کاور جلو','کاور پشت','سرشانه'],bu=['بلندی سینه','فاصله سینه'],L='تمام قد بلوز';
+for(const m in FM)FM[m]=FM[m].map(n=>n=='دور یقه'?'دور گردن':n);
+['تاپ','جلیقه','تونیک','مانتو'].forEach(m=>FM[m]=FM[m].concat(b,bu));
+['بلوز و تیشرت','تیشرت','پیراهن'].forEach(m=>FM[m]=FM[m].concat(b,[L],bu))})();
+FI['دور گردن']=['دور پایه‌ی گردن',30,50,1];delete FI['دور یقه'];
+Object.assign(FI,{'بالاتنه جلو':['از کنار گردن روی سینه تا خط کمر',30,60,1],'بالاتنه پشت':['از مهره‌ی پشت گردن تا خط کمر',30,55,1],'کاور جلو':['عرض جلو، از زیربغل تا زیربغل در سطح سینه',25,50,1],'کاور پشت':['عرض پشت، از زیربغل تا زیربغل در سطح کتف',25,50,1],'سرشانه':['از کنار گردن تا نوک شانه',8,20,1],'تمام قد بلوز':['از کنار گردن تا پایین بلوز (اگر بنویسید جای «قد» را می‌گیرد)',40,110,1],'بلندی سینه':['از کنار گردن تا نوک سینه',18,38,1],'فاصله سینه':['فاصله‌ی دو نوک سینه از هم',12,26,1]});
+const NS={'بالاتنه جلو':44,'بالاتنه پشت':40,'کاور جلو':34,'کاور پشت':36,'سرشانه':12,'تمام قد بلوز':65,'بلندی سینه':26,'فاصله سینه':18},NSM={'بالاتنه جلو':46,'بالاتنه پشت':42,'کاور جلو':38,'کاور پشت':40,'سرشانه':14,'تمام قد بلوز':72};
+const fm=(m,g)=>(FM[m]||[]).filter(n=>!(g=='m'&&(n=='بلندی سینه'||n=='فاصله سینه')));
+/*DATA-END*/
+</script>
+<script>
+(()=>{
+'use strict';
+const $=id=>document.getElementById(id);
+const LG=window.__LG;
+$('lg').innerHTML=LG('lg1');
+const API=(window.HESTIA_API||'').replace(/\/+$/,''),WA=window.HESTIA_WA||'';
+if(WA)$('ft').innerHTML='تماس مستقیم: <a href="'+WA.replace(/"/g,'')+'" rel="noopener">ارتباط با خیاط</a>';
+
+/* ---- digits ---- */
+const toEn=s=>String(s==null?'':s).replace(/[۰-۹]/g,c=>c.charCodeAt(0)-1776).replace(/[٠-٩]/g,c=>c.charCodeAt(0)-1632).replace(/[٫,،]/g,'.').replace(/٬/g,'');
+const toFa=s=>String(s).replace(/\d/g,d=>'۰۱۲۳۴۵۶۷۸۹'[d]);
+const normPhone=s=>toEn(s).replace(/[\s\-().+]/g,'').replace(/^0098/,'0').replace(/^98/,'0').replace(/^9(?=\d{9}$)/,'09');
+const phoneOk=p=>/^09\d{9}$/.test(p);
+
+/* ---- state ---- */
+let g='z',imgs=[],busy=false;
+const COLORS=[['مشکی','#111'],['سفید','#fff'],['کرم','#f3e6cf'],['بژ','#d9bf99'],['قهوه‌ای','#6b4226'],['طوسی','#8c8c8c'],['سرمه‌ای','#1b2a5a'],['آبی','#2f6fd6'],['سبز','#2e8b57'],['زرشکی','#7a1230'],['قرمز','#d12a2a'],['صورتی','#f08fb0'],['یاسی','#b69be0'],['زرد','#f4d03f']];
+const FABRICS=['کتان','ساتن','کرپ','حریر','جین','مخمل','لینن','پارچه کشی/ژرسه','فوتر/پلار','کتی/ابروبادی','شمیز','دیگر…'];
+
+/* ---- selects ---- */
+const fill=(el,arr,ph)=>{el.innerHTML=(ph?'<option value="">'+ph+'</option>':'')+arr.map(x=>'<option>'+x+'</option>').join('')};
+function loadModels(){fill($('model'),MODELS[g]);loadStyles();}
+function loadStyles(){fill($('style'),STY[$('model').value]||['—']);loadMeas();}
+function loadMeas(){
+  const keep={};document.querySelectorAll('#meas input').forEach(i=>keep[i.dataset.n]=i.value);
+  const box=$('meas');box.innerHTML='';
+  fm($('model').value,g).forEach(n=>{
+    const info=FI[n]||['',0,0],d=document.createElement('div');d.className='mi';
+    const id='m_'+box.children.length;
+    d.innerHTML='<label for="'+id+'"></label><div class="in"><input id="'+id+'" class="num" inputmode="decimal" autocomplete="off" maxlength="6"><span>cm</span></div><div class="hint"></div><div class="warn hide"></div>';
+    d.querySelector('label').innerHTML=n+(info[3]?' <span class="opt">(اختیاری)</span>':'');
+    d.querySelector('.hint').textContent=info[0]||'';
+    const inp=d.querySelector('input');inp.dataset.n=n;if(keep[n])inp.value=keep[n];
+    inp.addEventListener('input',()=>chk(inp,info,d.querySelector('.warn')));
+    if(inp.value)chk(inp,info,d.querySelector('.warn'));
+    box.appendChild(d)})}
+function chk(inp,info,w){
+  const raw=toEn(inp.value).trim();let msg='';
+  if(raw){const v=parseFloat(raw);
+    if(!/^\d+(\.\d+)?$/.test(raw))msg='عدد معتبر وارد کنید.';
+    else if(info[1]!=null&&(v<info[1]||v>info[2]))msg='این عدد معمولاً بین '+toFa(info[1])+' تا '+toFa(info[2])+' سانتی‌متر است؛ لطفاً دوباره بررسی کنید.'}
+  w.textContent=msg;w.classList.toggle('hide',!msg)}
+$('model').onchange=loadStyles;
+$('gSeg').onclick=e=>{const b=e.target.closest('button');if(!b)return;g=b.dataset.g;
+  [...$('gSeg').children].forEach(x=>x.classList.toggle('on',x===b));loadModels()};
+fill($('fabric'),FABRICS,'انتخاب کنید…');
+$('fabric').onchange=()=>$('fabric2').classList.toggle('hide',$('fabric').value!=='دیگر…');
+$('colors').innerHTML=COLORS.map(c=>'<button type="button" class="chip" data-c="'+c[0]+'"><i style="background:'+c[1]+'"></i>'+c[0]+'</button>').join('');
+$('colors').onclick=e=>{const b=e.target.closest('.chip');if(!b)return;const on=!b.classList.contains('on');
+  document.querySelectorAll('.chip').forEach(x=>x.classList.remove('on'));b.classList.toggle('on',on);$('color').value=on?b.dataset.c:''};
+$('color').oninput=()=>document.querySelectorAll('.chip').forEach(x=>x.classList.toggle('on',x.dataset.c===$('color').value.trim()));
+$('phone').addEventListener('input',e=>{const i=e.target,v=toEn(i.value).replace(/[^\d+\s\-]/g,'');if(v!==i.value)i.value=v});
+['name','phone','qty'].forEach(k=>$(k).addEventListener('input',()=>setErr(k)));
+loadModels();
+
+/* ---- images ---- */
+$('addImg').onclick=()=>{if(imgs.length>=3){$('e_img').textContent='حداکثر ۳ عکس می‌توانید ضمیمه کنید.';return}$('file').click()};
+$('file').onchange=async e=>{
+  $('e_img').textContent='';
+  const files=[...e.target.files];e.target.value='';
+  for(const f of files){
+    if(imgs.length>=3){$('e_img').textContent='حداکثر ۳ عکس پذیرفته می‌شود.';break}
+    try{imgs.push(await compress(f))}catch(x){$('e_img').textContent='این فایل به‌عنوان عکس خوانده نشد.'}
+    drawImgs()}};
+function compress(file){return new Promise((res,rej)=>{
+  const u=URL.createObjectURL(file),im=new Image();
+  im.onload=()=>{URL.revokeObjectURL(u);
+    const k=Math.min(1,720/Math.max(im.naturalWidth,im.naturalHeight)),w=Math.max(1,Math.round(im.naturalWidth*k)),h=Math.max(1,Math.round(im.naturalHeight*k));
+    const c=document.createElement('canvas');c.width=w;c.height=h;const x=c.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,w,h);x.drawImage(im,0,0,w,h);
+    let q=.72,d=c.toDataURL('image/jpeg',q);while(d.length>380000&&q>.3){q-=.1;d=c.toDataURL('image/jpeg',q)}
+    d.startsWith('data:image/jpeg')?res(d):rej(new Error('fmt'))};
+  im.onerror=()=>{URL.revokeObjectURL(u);rej(new Error('img'))};im.src=u})}
+function drawImgs(){
+  $('imgs').innerHTML='';
+  imgs.forEach((d,i)=>{const t=document.createElement('div');t.className='th';
+    t.innerHTML='<img alt="عکس مدل"><button type="button" aria-label="حذف عکس"></button>';
+    t.querySelector('img').src=d;t.querySelector('button').onclick=()=>{imgs.splice(i,1);drawImgs()};$('imgs').appendChild(t)});
+  $('addImg').textContent=imgs.length?'+ افزودن عکس دیگر ('+toFa(imgs.length)+' از ۳)':'+ افزودن عکس (دوربین یا گالری)'}
+
+/* ---- build / validate ---- */
+function setErr(k,m){$('e_'+k).textContent=m||'';$(k).classList.toggle('bad',!!m)}
+
+function build(){
+  let ok=true,first=null;const bad=(k,m)=>{setErr(k,m);ok=false;first=first||$(k)};
+  const name=$('name').value.trim().replace(/\s+/g,' ');
+  name.length<2?bad('name','لطفاً نام و نام‌خانوادگی خود را بنویسید.'):setErr('name');
+  const ph=normPhone($('phone').value);
+  !ph?bad('phone','شماره تماس را وارد کنید.'):!phoneOk(ph)?bad('phone','شماره موبایل معتبر نیست؛ مثال: ۰۹۱۲۳۴۵۶۷۸۹'):setErr('phone');
+  const qty=parseInt(toEn($('qty').value),10);
+  (!qty||qty<1||qty>999)?bad('qty','تعداد باید عددی بین ۱ تا ۹۹۹ باشد.'):setErr('qty');
+  const f=[];
+  document.querySelectorAll('#meas input').forEach(i=>{const v=toEn(i.value).trim();if(!v)return;
+    if(!/^\d+(\.\d+)?$/.test(v)){ok=false;first=first||i;i.classList.add('bad')}else{i.classList.remove('bad');f.push([i.dataset.n,v])}});
+  const fab=$('fabric').value==='دیگر…'?($('fabric2').value.trim()||'دیگر'):$('fabric').value;
+  const o={id:'o'+Date.now().toString(36)+Math.random().toString(36).slice(2,6),t:new Date().toISOString(),name,phone:ph,g,m:$('model').value,s:$('style').value,f,color:$('color').value.trim(),fabric:fab,qty:qty||1,note:$('note').value.trim(),imgs:imgs.slice()};
+  return{ok,first,o}}
+const showTop=m=>{$('topErr').textContent=m||'';$('topErr').classList.toggle('hide',!m)};
+
+/* ---- submit ---- */
+$('f').onsubmit=async e=>{
+  e.preventDefault();if(busy)return;showTop();
+  const r=build();
+  if(!r.ok){showTop('لطفاً موارد مشخص‌شده را اصلاح کنید.');r.first&&r.first.focus();r.first&&r.first.scrollIntoView({block:'center',behavior:'smooth'});return}
+  if(!API){showDone(r.o,true);return}
+  busy=true;const b=$('go');b.disabled=true;b.textContent='در حال ارسال…';
+  try{
+    const ctl=new AbortController(),tm=setTimeout(()=>ctl.abort(),30000);
+    const res=await fetch(API+'/orders',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(r.o),signal:ctl.signal});
+    clearTimeout(tm);
+    let j={};try{j=await res.json()}catch(x){}
+    if(res.status===201&&j.ok){r.o.id=j.id||r.o.id;showDone(r.o,false)}
+    else if(res.status===429)showTop('درخواست‌های زیادی ثبت شده است؛ لطفاً کمی بعد دوباره تلاش کنید.');
+    else if(res.status===413)showTop('حجم عکس‌ها زیاد است؛ تعداد یا اندازه‌ی عکس‌ها را کم کنید.');
+    else if(res.status===400)showTop('اطلاعات وارد شده پذیرفته نشد: '+(j.error||'لطفاً فرم را بررسی کنید.'));
+    else showTop('ثبت درخواست انجام نشد. اطلاعات شما حفظ شده است؛ دوباره تلاش کنید.');
+  }catch(x){showTop('اتصال به اینترنت یا سرور برقرار نشد. اطلاعات شما حفظ شده است؛ دوباره دکمه‌ی «ثبت درخواست» را بزنید.')}
+  busy=false;b.disabled=false;b.textContent='ثبت درخواست'};
+
+/* ---- done / fallback ---- */
+let last=null;
+function summary(o){
+  const L=[ 'سفارش دوخت هستیا','نام: '+o.name,'تلفن: '+o.phone,'گروه: '+(o.g=='z'?'بانوان':'آقایان'),'مدل: '+o.m+(o.s?' - '+o.s:'')];
+  if(o.f.length)L.push('اندازه‌ها (cm):',...o.f.map(p=>'- '+p[0]+': '+p[1]));
+  if(o.color)L.push('رنگ: '+o.color);if(o.fabric)L.push('پارچه: '+o.fabric);
+  L.push('تعداد: '+o.qty);if(o.note)L.push('توضیحات: '+o.note);if(o.imgs.length)L.push('عکس: '+o.imgs.length+' عدد (در فایل سفارش)');
+  L.push('کد: '+o.id);return L.join('\n')}
+function mkFile(o){
+  const fn='hestia-order-'+(o.name.replace(/[^A-Za-z0-9]+/g,'-').replace(/^-|-$/g,'').slice(0,30)||o.id)+'.json'; /* نام ASCII تا مرورگرها نام فایل را حفظ کنند */
+  return new File([JSON.stringify({app:'hestia-order',order:o})],fn,{type:'application/json'})}
+function showDone(o,fb){
+  last=o;$('formView').classList.add('hide');$('doneView').classList.remove('hide');
+  $('trk').textContent=o.id;$('fbBox').classList.toggle('hide',!fb);
+  $('doneMsg').textContent=fb?'درخواست شما آماده‌ی ارسال است.':'ممنونیم! به‌زودی با شما تماس می‌گیریم.';
+  window.scrollTo(0,0)}
+function download(file){const u=URL.createObjectURL(file),a=document.createElement('a');a.href=u;a.download=file.name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),4000)}
+$('shareBtn').onclick=async()=>{
+  const f=mkFile(last);
+  try{if(navigator.canShare&&navigator.canShare({files:[f]})){await navigator.share({files:[f],title:'سفارش دوخت هستیا',text:'سفارش دوخت'});return}}
+  catch(e){if(e&&e.name==='AbortError')return}
+  download(f);alert('فایل سفارش ذخیره شد. آن را برای خیاط ارسال کنید.')};
+$('copyBtn').onclick=async()=>{
+  const t=summary(last);let ok=false;
+  try{await navigator.clipboard.writeText(t);ok=true}catch(e){
+    const ta=document.createElement('textarea');ta.value=t;document.body.appendChild(ta);ta.select();try{ok=document.execCommand('copy')}catch(x){}ta.remove()}
+  $('copyBtn').textContent=ok?'کپی شد ✓':'کپی نشد؛ دوباره تلاش کنید';setTimeout(()=>$('copyBtn').textContent='کپی متن خلاصه',2000)};
+$('again').onclick=()=>{
+  $('f').reset();imgs=[];drawImgs();g='z';[...$('gSeg').children].forEach((x,i)=>x.classList.toggle('on',i==0));
+  document.querySelectorAll('.chip').forEach(x=>x.classList.remove('on'));$('fabric2').classList.add('hide');
+  $('meas').innerHTML='';loadModels();['name','phone','qty'].forEach(k=>setErr(k));showTop();
+  $('doneView').classList.add('hide');$('formView').classList.remove('hide');window.scrollTo(0,0)};
+window.__order={build,summary};
+})();
+</script>
+</body>
+</html>
