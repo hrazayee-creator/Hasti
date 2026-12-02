@@ -3,27 +3,27 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#6b1f4b">
+<meta name="theme-color" content="#1b3a8f">
 <title>ثبت سفارش دوخت | دوخت هستیا</title>
 <style>
-:root{--p:#6b1f4b;--a:#e87896;--bg:#fbf4f6;--bd:#efd9e2;--tx:#2b1a24;--m:#8a6a7b;--er:#c0264a;--wn:#b36b00;--ok:#1f8a5b}
+:root{--p:#1b3a8f;--a:#c8283c;--bg:#f1f2f5;--bd:#cfd5e2;--tx:#0f1a2e;--m:#2f3b55;--er:#c8283c;--wn:#b36b00;--ok:#1f8a5b}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--tx);font:15px/1.7 Vazirmatn,Tahoma,"Segoe UI",system-ui,sans-serif;padding-bottom:40px}
-header{margin:calc(10px + env(safe-area-inset-top)) 12px 0;padding:10px 14px;display:flex;align-items:center;gap:12px;background:#fff;border:1px solid var(--bd);border-radius:24px;box-shadow:0 8px 30px #6b1f4b26}
-header svg{width:44px;height:44px;flex:none;border-radius:12px;box-shadow:0 4px 12px #6b1f4b44}
+header{margin:calc(10px + env(safe-area-inset-top)) 12px 0;padding:10px 14px;display:flex;align-items:center;gap:12px;background:#fff;border:1px solid var(--bd);border-radius:24px;box-shadow:0 8px 30px #1b3a8f26}
+header svg{width:44px;height:44px;flex:none;border-radius:12px;box-shadow:0 4px 12px #1b3a8f44}
 header b{font-size:19px;color:var(--p);display:block;line-height:1.3}header small{color:var(--m)}
 main{max-width:560px;margin:0 auto;padding:14px 12px}
-.hero{background:linear-gradient(135deg,#6b1f4b,#e87896);color:#fff;border-radius:22px;padding:16px 18px;margin-bottom:14px}
+.hero{background:linear-gradient(135deg,#1b3a8f,#c8283c);color:#fff;border-radius:22px;padding:16px 18px;margin-bottom:14px}
 .hero h1{margin:0 0 4px;font-size:18px}.hero p{margin:0;font-size:13.5px;opacity:.95}
-.card{background:#fff;border:1px solid var(--bd);border-radius:20px;padding:14px;margin-bottom:12px;box-shadow:0 4px 16px #6b1f4b12}
+.card{background:#fff;border:1px solid var(--bd);border-radius:20px;padding:14px;margin-bottom:12px;box-shadow:0 4px 16px #1b3a8f12}
 .card h2{margin:0 0 10px;font-size:15.5px;color:var(--p)}
 label,.lb{display:block;font-weight:600;font-size:14px;margin:10px 0 4px}
 label:first-child,.lb:first-child{margin-top:0}
 .opt{color:var(--m);font-weight:400;font-size:12.5px}.req{color:var(--er)}
 input,select,textarea{width:100%;min-height:46px;padding:10px 12px;border:1.5px solid var(--bd);border-radius:14px;background:#fff;color:var(--tx);font:inherit;outline:none}
 textarea{min-height:90px;resize:vertical}
-input:focus,select:focus,textarea:focus{border-color:var(--a);box-shadow:0 0 0 3px #e8789633}
+input:focus,select:focus,textarea:focus{border-color:var(--a);box-shadow:0 0 0 3px #c8283c33}
 input.bad,select.bad{border-color:var(--er)}
 input[type=tel],input.num{direction:ltr;text-align:right}
 select{appearance:none;-webkit-appearance:none;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%236b1f4b' stroke-width='3' stroke-linecap='round'%3E%3Cpath d='M5 9l7 7 7-7'/%3E%3C/svg%3E") no-repeat left 14px center;padding-left:36px}
@@ -32,12 +32,12 @@ select{appearance:none;-webkit-appearance:none;background:#fff url("data:image/s
 .warn{font-size:12.5px;color:var(--wn);margin-top:3px}
 .seg{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .seg button{min-height:46px;border:1.5px solid var(--bd);background:#fff;border-radius:14px;font:inherit;font-weight:600;color:var(--m);cursor:pointer}
-.seg button.on{background:linear-gradient(135deg,#6b1f4b,#e87896);color:#fff;border-color:transparent}
+.seg button.on{background:linear-gradient(135deg,#1b3a8f,#c8283c);color:#fff;border-color:transparent}
 .row2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
 .chip{display:flex;align-items:center;gap:6px;min-height:44px;padding:4px 12px 4px 10px;border:1.5px solid var(--bd);border-radius:22px;background:#fff;font:inherit;font-size:13.5px;cursor:pointer;color:var(--tx)}
 .chip i{width:22px;height:22px;border-radius:50%;border:1px solid #0002;flex:none}
-.chip.on{border-color:var(--p);box-shadow:0 0 0 2px #6b1f4b33;font-weight:700}
+.chip.on{border-color:var(--p);box-shadow:0 0 0 2px #1b3a8f33;font-weight:700}
 .meas{display:grid;grid-template-columns:1fr;gap:2px}
 .mi{padding:6px 0;border-bottom:1px dashed var(--bd)}.mi:last-child{border:0}
 .mi label{margin:0 0 4px}
@@ -49,12 +49,12 @@ select{appearance:none;-webkit-appearance:none;background:#fff url("data:image/s
 .th button{position:absolute;top:2px;left:2px;width:44px;height:44px;border:0;background:none;padding:0;cursor:pointer}
 .th button::after{content:"×";position:absolute;top:4px;left:4px;width:26px;height:26px;border-radius:50%;background:#000a;color:#fff;font-size:20px;line-height:25px;text-align:center}
 .add{min-height:48px;width:100%;border:2px dashed var(--a);background:#fff7fa;color:var(--p);border-radius:14px;font:inherit;font-weight:600;cursor:pointer}
-.btn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:52px;border:0;border-radius:16px;background:linear-gradient(135deg,#6b1f4b,#e87896);color:#fff;font:inherit;font-size:16px;font-weight:700;cursor:pointer;box-shadow:0 6px 18px #6b1f4b44}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:52px;border:0;border-radius:16px;background:linear-gradient(135deg,#1b3a8f,#c8283c);color:#fff;font:inherit;font-size:16px;font-weight:700;cursor:pointer;box-shadow:0 6px 18px #1b3a8f44}
 .btn.sec{background:#fff;color:var(--p);border:1.5px solid var(--p);box-shadow:none;margin-top:10px}
 .btn:disabled{opacity:.6}
 .alert{background:#fff0f3;border:1px solid #f3b6c4;color:var(--er);border-radius:14px;padding:10px 12px;margin-bottom:12px;font-size:14px}
 .done{text-align:center;padding:24px 16px}
-.done .ck{width:72px;height:72px;margin:0 auto 10px;border-radius:50%;background:linear-gradient(135deg,#6b1f4b,#e87896);display:flex;align-items:center;justify-content:center}
+.done .ck{width:72px;height:72px;margin:0 auto 10px;border-radius:50%;background:linear-gradient(135deg,#1b3a8f,#c8283c);display:flex;align-items:center;justify-content:center}
 .code{display:inline-block;direction:ltr;font-family:ui-monospace,Menlo,monospace;font-size:20px;font-weight:700;letter-spacing:1px;color:var(--p);background:#fbeaf0;border-radius:12px;padding:6px 16px;margin:8px 0;user-select:all}
 .note{background:#fff8e6;border:1px solid #f2dc9b;border-radius:14px;padding:10px 12px;font-size:13.5px;text-align:right;margin:12px 0}
 .hide{display:none!important}
@@ -113,13 +113,15 @@ footer a{color:var(--p)}
 <div id="doneView" class="hide">
  <div class="card done">
   <div class="ck"><svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
-  <h2 style="font-size:19px">درخواست شما ثبت شد</h2>
+  <h2 style="font-size:19px" id="doneH">درخواست شما ثبت شد</h2>
   <div id="doneMsg">ممنونیم! به‌زودی با شما تماس می‌گیریم.</div>
   <div>کد پیگیری:</div><div class="code" id="trk"></div>
   <div id="fbBox" class="hide">
-   <div class="note">چون این صفحه به سرور وصل نیست، درخواست شما <b>هنوز برای خیاط ارسال نشده است</b>. لطفاً فایل سفارش را از دکمه‌ی زیر ارسال کنید، یا همان فایل را از طریق اینستاگرام، تلگرام، ایتا یا واتساپ برای خیاط بفرستید.</div>
-   <button class="btn" id="shareBtn" type="button">ارسال فایل سفارش</button>
-   <button class="btn sec" id="copyBtn" type="button">کپی متن خلاصه</button>
+   <div class="note">ارسال مستقیم به خیاط فعال نیست، برای همین درخواست شما <b>هنوز ارسال نشده است</b>. لطفاً با دکمه‌ی زیر آن را در اینستاگرام، تلگرام، واتساپ یا ایتا برای خیاط بفرستید. اگر مدل شما عکس دارد، دکمه‌ی «ارسال عکس‌ها» را هم بزنید.</div>
+   <button class="btn" id="shareBtn" type="button">📤 ارسال سفارش برای خیاط</button>
+   <button class="btn sec" id="photoBtn" type="button">🖼 ارسال عکس‌های مدل</button>
+   <button class="btn sec" id="copyBtn" type="button">📋 کپی متن سفارش</button>
+   <button class="btn sec" id="fileBtn" type="button">💾 ذخیره به‌صورت فایل</button>
   </div>
   <button class="btn sec" id="again" type="button" style="margin-top:18px">ثبت درخواست جدید</button>
  </div>
@@ -129,17 +131,17 @@ footer a{color:var(--p)}
 <script src="config.js"></script>
 <script>
 /*DATA-START*/
-const LG=id=>`<defs><linearGradient id="${id}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6b1f4b"/><stop offset="1" stop-color="#e87896"/></linearGradient></defs><rect width="1024" height="1024" rx="220" fill="url(#${id})"/><path d="M700 260L330 700" stroke="#fff" stroke-width="34" stroke-linecap="round"/><circle cx="692" cy="258" r="42" fill="none" stroke="#fff" stroke-width="22"/><path d="M692 300C760 420 640 520 700 730" fill="none" stroke="#ffd678" stroke-width="14" stroke-linecap="round"/><path d="M300 820h50M395 820h50M490 820h50M585 820h50M680 820h50" stroke="#fff" stroke-width="16" stroke-linecap="round"/>`;
+const LG=id=>`<defs><linearGradient id="${id}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1b3a8f"/><stop offset="1" stop-color="#c8283c"/></linearGradient></defs><rect width="1024" height="1024" rx="220" fill="url(#${id})"/><path d="M700 260L330 700" stroke="#fff" stroke-width="34" stroke-linecap="round"/><circle cx="692" cy="258" r="42" fill="none" stroke="#fff" stroke-width="22"/><path d="M692 300C760 420 640 520 700 730" fill="none" stroke="#ffd678" stroke-width="14" stroke-linecap="round"/><path d="M300 820h50M395 820h50M490 820h50M585 820h50M680 820h50" stroke="#fff" stroke-width="16" stroke-linecap="round"/>`;
 window.__LG=LG;
-const MODELS={z:['شلوار','شلوارک','مانتو','تونیک','پیراهن','بلوز و تیشرت','تاپ','دامن','هودی','سویشرت','کت','کافتان','لباس مجلسی','لباس عروس','کلاه'],m:['شلوار','شلوارک','پیراهن','تیشرت','جلیقه','هودی','سویشرت','کت','کلاه']};
-const STY={'هودی':['کانگورو'],'سویشرت':['یقه گرد'],'کت':['ساده','کلوش'],'کافتان':['ساده','کلوش'],'لباس مجلسی':['ای‌لاین','کلوش','راسته','چین‌دار'],'لباس عروس':['کلوش','ای‌لاین','چین‌دار'],'شلوار':['راسته','دمپا','تنگ','گشاد','جین','کارگو','پالازو','جاگر'],'دامن':['راسته','ای‌لاین','کلوش','چین‌دار'],'شلوارک':['راسته'],'تاپ':['یقه گرد','یقه هفت'],'تونیک':['ساده','کلوش'],'مانتو':['ساده','کلوش'],'پیراهن':['یقه‌دار','یقه گرد'],'بلوز و تیشرت':['یقه گرد','یقه هفت'],'تیشرت':['یقه گرد','یقه هفت'],'جلیقه':['یقه هفت','یقه گرد'],'کلاه':['لبه‌دار','بدون لبه']};
-const FM={'هودی':['قد','دور سینه','دور کمر','دور باسن','عرض شانه','قد آستین','دور یقه','دور مچ','دور سر هود'],'سویشرت':['قد','دور سینه','دور کمر','دور باسن','عرض شانه','قد آستین','دور یقه','دور مچ'],'کت':['قد','دور سینه','دور کمر','دور باسن','عرض شانه','قد آستین','دور یقه','دور مچ'],'کافتان':['قد جلو','قد پشت','دور سینه','دور کمر','دور باسن','عرض شانه','قد آستین','دور مچ'],'لباس مجلسی':['قد بالاتنه','قد دامن','دور سینه','دور کمر','دور باسن','قد باسن','عرض شانه','دور یقه'],'لباس عروس':['قد بالاتنه','قد دامن','دور سینه','دور کمر','دور باسن','قد باسن','عرض شانه','دور یقه'],'شلوارک':['قد','دور کمر','دور باسن','قد فاق','دور ران'],'تاپ':['قد','دور سینه','دور کمر','دور باسن','عرض شانه','دور یقه'],'تونیک':['قد جلو','قد پشت','دور سینه','دور کمر','دور باسن','عرض شانه','قد آستین','دور مچ'],'شلوار':['قد','دور کمر','دور باسن','قد فاق','دور ران','دور زانو','دم پا'],'پیراهن':['قد','دور سینه','دور کمر','دور باسن','عرض شانه','قد آستین','دور یقه','دور مچ'],'مانتو':['قد جلو','قد پشت','دور سینه','دور کمر','دور باسن','عرض شانه','قد آستین','دور مچ'],'دامن':['قد','دور کمر','دور باسن','قد باسن'],'کلاه':['دور سر','ارتفاع','عرض لبه'],'بلوز و تیشرت':['قد','دور سینه','دور کمر','دور باسن','عرض شانه','قد آستین','دور یقه'],'تیشرت':['قد','دور سینه','دور کمر','دور باسن','عرض شانه','قد آستین','دور یقه'],'جلیقه':['قد','دور سینه','دور کمر','دور باسن','عرض شانه','دور یقه']};
+const MODELS={z:['شلوار','شلوارک','مانتو','تونیک','پیراهن','شومیز','بلوز و تیشرت','تاپ','دامن','هودی','سویشرت','کت','کافتان','لباس مجلسی','لباس عروس','کلاه'],m:['شلوار','شلوارک','پیراهن','تیشرت','جلیقه','هودی','سویشرت','کت','کلاه']};
+const STY={'شومیز':['یقه‌دار','یقه گرد','پاپیونی'],'هودی':['کانگورو'],'سویشرت':['یقه گرد'],'کت':['ساده','کلوش'],'کافتان':['ساده','کلوش'],'لباس مجلسی':['ای‌لاین','کلوش','راسته','چین‌دار'],'لباس عروس':['کلوش','ای‌لاین','چین‌دار'],'شلوار':['راسته','دمپا','تنگ','گشاد','جین','کارگو','پالازو','جاگر'],'دامن':['راسته','ای‌لاین','کلوش','چین‌دار'],'شلوارک':['راسته'],'تاپ':['یقه گرد','یقه هفت'],'تونیک':['ساده','کلوش'],'مانتو':['ساده','کلوش'],'پیراهن':['یقه‌دار','یقه گرد'],'بلوز و تیشرت':['یقه گرد','یقه هفت'],'تیشرت':['یقه گرد','یقه هفت'],'جلیقه':['یقه هفت','یقه گرد'],'کلاه':['لبه‌دار','بدون لبه']};
+const FM={'شومیز':['قد','دور سینه','دور کمر','دور باسن','عرض شانه','قد آستین','دور یقه','دور مچ'],'هودی':['قد','دور سینه','دور کمر','دور باسن','عرض شانه','قد آستین','دور یقه','دور مچ','دور سر هود'],'سویشرت':['قد','دور سینه','دور کمر','دور باسن','عرض شانه','قد آستین','دور یقه','دور مچ'],'کت':['قد','دور سینه','دور کمر','دور باسن','عرض شانه','قد آستین','دور یقه','دور مچ'],'کافتان':['قد جلو','قد پشت','دور سینه','دور کمر','دور باسن','عرض شانه','قد آستین','دور مچ'],'لباس مجلسی':['قد بالاتنه','قد دامن','دور سینه','دور کمر','دور باسن','قد باسن','عرض شانه','دور یقه'],'لباس عروس':['قد بالاتنه','قد دامن','دور سینه','دور کمر','دور باسن','قد باسن','عرض شانه','دور یقه'],'شلوارک':['قد','دور کمر','دور باسن','قد فاق','دور ران'],'تاپ':['قد','دور سینه','دور کمر','دور باسن','عرض شانه','دور یقه'],'تونیک':['قد جلو','قد پشت','دور سینه','دور کمر','دور باسن','عرض شانه','قد آستین','دور مچ'],'شلوار':['قد','دور کمر','دور باسن','قد فاق','دور ران','دور زانو','دم پا'],'پیراهن':['قد','دور سینه','دور کمر','دور باسن','عرض شانه','قد آستین','دور یقه','دور مچ'],'مانتو':['قد جلو','قد پشت','دور سینه','دور کمر','دور باسن','عرض شانه','قد آستین','دور مچ'],'دامن':['قد','دور کمر','دور باسن','قد باسن'],'کلاه':['دور سر','ارتفاع','عرض لبه'],'بلوز و تیشرت':['قد','دور سینه','دور کمر','دور باسن','عرض شانه','قد آستین','دور یقه'],'تیشرت':['قد','دور سینه','دور کمر','دور باسن','عرض شانه','قد آستین','دور یقه'],'جلیقه':['قد','دور سینه','دور کمر','دور باسن','عرض شانه','دور یقه']};
 const FI={'قد بالاتنه':['از کنار گردن روی سینه تا خط کمر، به‌علاوه‌ی دو سانتی‌متر',30,65],'قد دامن':['از خط کمر تا پایین دامن',40,200],'دور سر هود':['دور سر از روی پیشانی (برای هود؛ اگر ننویسید حدود ۵۶ حساب می‌شود)',48,64,1],'قد':['طول کامل (شلوار: از کمر تا ته پا؛ دامن و پیراهن: از بالا تا پایین)',30,150],'قد جلو':['از کنار گردن روی سینه تا پایین',40,130],'قد پشت':['از کنار گردن روی کمر تا پایین',40,130],'دور کمر':['دور باریک‌ترین قسمت کمر',45,150],'دور باسن':['دور پهن‌ترین قسمت باسن',60,170],'دور سینه':['دور برجسته‌ترین قسمت سینه',60,160],'عرض شانه':['نوک یک شانه تا نوک شانه‌ی دیگر',30,60,1],'قد آستین':['از نوک شانه تا مچ دست',40,75],'دور یقه':['دور پایه‌ی گردن',30,50,1],'دور مچ':['دور مچ دست',12,30,1],'قد فاق':['از کمر تا روی صندلی در حالت نشسته',18,45],'دور ران':['دور پهن‌ترین قسمت ران',40,100,1],'دور زانو':['دور زانو',28,65,1],'دم پا':['دور ته پاچه (دلخواه)',22,70,1],'قد باسن':['از کمر تا پهن‌ترین قسمت باسن',14,30,1],'دور سر':['دور سر از روی پیشانی',48,64],'ارتفاع':['ارتفاع بدنه‌ی کلاه',4,35],'عرض لبه':['عرض لبه (۰ = بدون لبه)',0,15,1]};
 FM0=JSON.stringify(FM);
 (()=>{const b=['بالاتنه جلو','بالاتنه پشت','کاور جلو','کاور پشت','سرشانه'],bu=['بلندی سینه','فاصله سینه'],L='تمام قد بلوز';
 for(const m in FM)FM[m]=FM[m].map(n=>n=='دور یقه'?'دور گردن':n);
 ['تاپ','جلیقه','تونیک','مانتو'].forEach(m=>FM[m]=FM[m].concat(b,bu));
-['بلوز و تیشرت','تیشرت','پیراهن'].forEach(m=>FM[m]=FM[m].concat(b,[L],bu))})();
+['بلوز و تیشرت','تیشرت','پیراهن','شومیز'].forEach(m=>FM[m]=FM[m].concat(b,[L],bu))})();
 FI['دور گردن']=['دور پایه‌ی گردن',30,50,1];delete FI['دور یقه'];
 Object.assign(FI,{'بالاتنه جلو':['از کنار گردن روی سینه تا خط کمر',30,60,1],'بالاتنه پشت':['از مهره‌ی پشت گردن تا خط کمر',30,55,1],'کاور جلو':['عرض جلو، از زیربغل تا زیربغل در سطح سینه',25,50,1],'کاور پشت':['عرض پشت، از زیربغل تا زیربغل در سطح کتف',25,50,1],'سرشانه':['از کنار گردن تا نوک شانه',8,20,1],'تمام قد بلوز':['از کنار گردن تا پایین بلوز (اگر بنویسید جای «قد» را می‌گیرد)',40,110,1],'بلندی سینه':['از کنار گردن تا نوک سینه',18,38,1],'فاصله سینه':['فاصله‌ی دو نوک سینه از هم',12,26,1]});
 const NS={'بالاتنه جلو':44,'بالاتنه پشت':40,'کاور جلو':34,'کاور پشت':36,'سرشانه':12,'تمام قد بلوز':65,'بلندی سینه':26,'فاصله سینه':18},NSM={'بالاتنه جلو':46,'بالاتنه پشت':42,'کاور جلو':38,'کاور پشت':40,'سرشانه':14,'تمام قد بلوز':72};
@@ -152,7 +154,7 @@ const fm=(m,g)=>(FM[m]||[]).filter(n=>!(g=='m'&&(n=='بلندی سینه'||n=='�
 const $=id=>document.getElementById(id);
 const LG=window.__LG;
 $('lg').innerHTML=LG('lg1');
-const API=(window.HESTIA_API||'').replace(/\/+$/,''),WA=window.HESTIA_WA||'';
+const CFG=!!(window.HESTIA_API||'').trim(),API=(CFG?window.HESTIA_API:new URL('api',location.href).href).replace(/\/+$/,''),WA=window.HESTIA_WA||'';
 if(WA)$('ft').innerHTML='تماس مستقیم: <a href="'+WA.replace(/"/g,'')+'" rel="noopener">ارتباط با خیاط</a>';
 
 /* ---- digits ---- */
@@ -250,19 +252,20 @@ $('f').onsubmit=async e=>{
   e.preventDefault();if(busy)return;showTop();
   const r=build();
   if(!r.ok){showTop('لطفاً موارد مشخص‌شده را اصلاح کنید.');r.first&&r.first.focus();r.first&&r.first.scrollIntoView({block:'center',behavior:'smooth'});return}
-  if(!API){showDone(r.o,true);return}
   busy=true;const b=$('go');b.disabled=true;b.textContent='در حال ارسال…';
   try{
     const ctl=new AbortController(),tm=setTimeout(()=>ctl.abort(),30000);
     const res=await fetch(API+'/orders',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(r.o),signal:ctl.signal});
     clearTimeout(tm);
-    let j={};try{j=await res.json()}catch(x){}
+    let j=null;try{j=await res.json()}catch(x){}
+    if(!CFG&&(!j||res.status===404||res.status===405)){showDone(r.o,true);busy=false;b.disabled=false;b.textContent='ثبت درخواست';return}
+    j=j||{};
     if(res.status===201&&j.ok){r.o.id=j.id||r.o.id;showDone(r.o,false)}
     else if(res.status===429)showTop('درخواست‌های زیادی ثبت شده است؛ لطفاً کمی بعد دوباره تلاش کنید.');
     else if(res.status===413)showTop('حجم عکس‌ها زیاد است؛ تعداد یا اندازه‌ی عکس‌ها را کم کنید.');
     else if(res.status===400)showTop('اطلاعات وارد شده پذیرفته نشد: '+(j.error||'لطفاً فرم را بررسی کنید.'));
     else showTop('ثبت درخواست انجام نشد. اطلاعات شما حفظ شده است؛ دوباره تلاش کنید.');
-  }catch(x){showTop('اتصال به اینترنت یا سرور برقرار نشد. اطلاعات شما حفظ شده است؛ دوباره دکمه‌ی «ثبت درخواست» را بزنید.')}
+  }catch(x){if(!CFG){showDone(r.o,true);busy=false;b.disabled=false;b.textContent='ثبت درخواست';return}showTop('اتصال به اینترنت یا سرور برقرار نشد. اطلاعات شما حفظ شده است؛ دوباره دکمه‌ی «ثبت درخواست» را بزنید.')}
   busy=false;b.disabled=false;b.textContent='ثبت درخواست'};
 
 /* ---- done / fallback ---- */
@@ -277,21 +280,24 @@ function mkFile(o){
   const fn='hestia-order-'+(o.name.replace(/[^A-Za-z0-9]+/g,'-').replace(/^-|-$/g,'').slice(0,30)||o.id)+'.json'; /* نام ASCII تا مرورگرها نام فایل را حفظ کنند */
   return new File([JSON.stringify({app:'hestia-order',order:o})],fn,{type:'application/json'})}
 function showDone(o,fb){
-  last=o;$('formView').classList.add('hide');$('doneView').classList.remove('hide');
-  $('trk').textContent=o.id;$('fbBox').classList.toggle('hide',!fb);
-  $('doneMsg').textContent=fb?'درخواست شما آماده‌ی ارسال است.':'ممنونیم! به‌زودی با شما تماس می‌گیریم.';
+  last=o;$('doneH').textContent=fb?'درخواست شما آماده‌ی ارسال است':'درخواست شما ثبت شد';$('formView').classList.add('hide');$('doneView').classList.remove('hide');
+  $('trk').textContent=o.id;$('fbBox').classList.toggle('hide',!fb);$('photoBtn').classList.toggle('hide',!o.imgs.length);
+  $('doneMsg').textContent=fb?'درخواست شما آماده است؛ فقط باید آن را برای خیاط بفرستید.':'ممنونیم! به‌زودی با شما تماس می‌گیریم.';
   window.scrollTo(0,0)}
 function download(file){const u=URL.createObjectURL(file),a=document.createElement('a');a.href=u;a.download=file.name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),4000)}
-$('shareBtn').onclick=async()=>{
-  const f=mkFile(last);
-  try{if(navigator.canShare&&navigator.canShare({files:[f]})){await navigator.share({files:[f],title:'سفارش دوخت هستیا',text:'سفارش دوخت'});return}}
-  catch(e){if(e&&e.name==='AbortError')return}
-  download(f);alert('فایل سفارش ذخیره شد. آن را برای خیاط ارسال کنید.')};
-$('copyBtn').onclick=async()=>{
-  const t=summary(last);let ok=false;
-  try{await navigator.clipboard.writeText(t);ok=true}catch(e){
-    const ta=document.createElement('textarea');ta.value=t;document.body.appendChild(ta);ta.select();try{ok=document.execCommand('copy')}catch(x){}ta.remove()}
-  $('copyBtn').textContent=ok?'کپی شد ✓':'کپی نشد؛ دوباره تلاش کنید';setTimeout(()=>$('copyBtn').textContent='کپی متن خلاصه',2000)};
+const b64u=t=>btoa(String.fromCharCode(...new TextEncoder().encode(t))).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');
+function codeOf(o){const c=Object.assign({},o);c.nimg=o.imgs.length;delete c.imgs;return 'HST1.'+b64u(JSON.stringify(c))}
+function shareText(o){return summary(o).replace(/\nعکس:.*$/m,o.imgs.length?'\nعکس: '+o.imgs.length+' عدد (جداگانه ارسال می‌شود)':'')+'\n\nبرای ثبت در برنامه‌ی خیاط این لینک را باز کنید:\n'+new URL('index.html',location.href).href+'#o='+codeOf(o)}
+const imgFiles=o=>o.imgs.map((d,i)=>{const a=atob(d.split(',')[1]),u=new Uint8Array(a.length);for(let k=0;k<a.length;k++)u[k]=a.charCodeAt(k);return new File([u],'model-'+(i+1)+'.jpg',{type:'image/jpeg'})});
+async function copyT(t){try{await navigator.clipboard.writeText(t);return true}catch(e){const ta=document.createElement('textarea');ta.value=t;document.body.appendChild(ta);ta.select();let ok=false;try{ok=document.execCommand('copy')}catch(x){}ta.remove();return ok}}
+$('shareBtn').onclick=async()=>{const t=shareText(last);
+  try{if(navigator.share){await navigator.share({title:'سفارش دوخت هستیا',text:t});return}}catch(e){if(e&&e.name==='AbortError')return}
+  const ok=await copyT(t);alert(ok?'متن سفارش کپی شد. آن را در پیام‌رسان برای خیاط بچسبانید و بفرستید.':'کپی نشد؛ از دکمه‌ی «ذخیره به‌صورت فایل» استفاده کنید.')};
+$('photoBtn').onclick=async()=>{const fs=imgFiles(last);
+  try{if(navigator.canShare&&navigator.canShare({files:fs})){await navigator.share({files:fs,title:'عکس مدل'});return}}catch(e){if(e&&e.name==='AbortError')return}
+  fs.forEach(download);alert('عکس‌ها ذخیره شد. آن‌ها را در همان گفتگو برای خیاط بفرستید.')};
+$('fileBtn').onclick=()=>{download(mkFile(last));alert('فایل سفارش ذخیره شد. آن را برای خیاط بفرستید.')};
+$('copyBtn').onclick=async()=>{const ok=await copyT(shareText(last));$('copyBtn').textContent=ok?'کپی شد ✓':'کپی نشد؛ دوباره تلاش کنید';setTimeout(()=>$('copyBtn').textContent='📋 کپی متن سفارش',2000)};
 $('again').onclick=()=>{
   $('f').reset();imgs=[];drawImgs();g='z';[...$('gSeg').children].forEach((x,i)=>x.classList.toggle('on',i==0));
   document.querySelectorAll('.chip').forEach(x=>x.classList.remove('on'));$('fabric2').classList.add('hide');
