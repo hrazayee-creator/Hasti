@@ -258,7 +258,7 @@ $('f').onsubmit=async e=>{
     const res=await fetch(API+'/orders',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(r.o),signal:ctl.signal});
     clearTimeout(tm);
     let j=null;try{j=await res.json()}catch(x){}
-    if(!CFG&&(!j||res.status===404||res.status===405)){showDone(r.o,true);busy=false;b.disabled=false;b.textContent='ثبت درخواست';return}
+    if(!CFG&&(!j||res.status===404||res.status===405||res.status>=500)){showDone(r.o,true);busy=false;b.disabled=false;b.textContent='ثبت درخواست';return}
     j=j||{};
     if(res.status===201&&j.ok){r.o.id=j.id||r.o.id;showDone(r.o,false)}
     else if(res.status===429)showTop('درخواست‌های زیادی ثبت شده است؛ لطفاً کمی بعد دوباره تلاش کنید.');
